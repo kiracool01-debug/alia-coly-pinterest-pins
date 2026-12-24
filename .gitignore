@@ -1,0 +1,3 @@
+# Only host final 1000x1500 Pin PNGs in this public media repo
+*.csv
+preview_*.png
